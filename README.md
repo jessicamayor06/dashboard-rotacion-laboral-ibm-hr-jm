@@ -67,11 +67,11 @@ Agrega aquí al menos una captura de pantalla del dashboard funcionando una vez 
 
 ## Información académica
 
-- **Estudiante:** [Nombre completo como aparece en el foro]
+- **Estudiante:** Jessica Marcela Mayor Montenegro
 - **Curso:** Programación para el análisis de datos
-- **Código:** 203008069
+- **Código:** 203008069_27
 - **Universidad:** Universidad Nacional Abierta y a Distancia (UNAD)
-- **Fecha:** [Fecha de entrega]
+- **Fecha:** 2/12/2026
 
 ## Fuente de los datos
 
