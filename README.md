@@ -76,3 +76,12 @@ Agrega aquí al menos una captura de pantalla del dashboard funcionando una vez 
 ## Fuente de los datos
 
 IBM HR Analytics – Employee Attrition & Performance, conjunto de datos distribuido a través de Kaggle.
+## Dashboard publicado
+
+La aplicación interactiva se encuentra disponible en Streamlit Community Cloud:
+
+[Consultar dashboard de rotación laboral](https://dashboard-rotacion-laboral-ibm-hr-jm-qsxdleykgyhcwp9uqxkepf.streamlit.app)
+
+## Repositorio del proyecto
+
+https://github.com/jessicamayor06/dashboard-rotacion-laboral-ibm-hr-jm
