@@ -307,12 +307,17 @@ st.write(
 st.subheader("¿Qué encontré?")
 st.write(
     "En los registros analizados, cerca de 16 de cada 100 empleados aparecen "
-    "como personas que abandonaron la organización. También se observa que, "
-    "en general, quienes acumulan más años de experiencia tienden a tener "
-    "ingresos mensuales más altos. Al comparar los dos grupos, el ingreso "
-    "promedio de quienes permanecen es de 6.832,74, mientras que el de quienes "
+    "como personas que abandonaron la organización. También se observa que "
+    "los empleados con más años de experiencia suelen presentar ingresos "
+    "mensuales más altos. La medida estadística de esta relación fue de "
+    "0,7729, lo que refleja una asociación positiva marcada dentro de los "
+    "registros estudiados. Esto no significa que la experiencia, por sí sola, "
+    "provoque un aumento salarial. El nivel del cargo y las responsabilidades "
+    "también pueden influir. Al comparar los dos grupos, el ingreso promedio "
+    "de quienes permanecen es de 6.832,74, mientras que el de quienes "
     "abandonaron es de 4.787,09."
 )
+
 
 st.subheader("¿Qué significa?")
 st.write(
