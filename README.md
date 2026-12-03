@@ -85,3 +85,6 @@ La aplicación interactiva se encuentra disponible en Streamlit Community Cloud:
 ## Repositorio del proyecto
 
 https://github.com/jessicamayor06/dashboard-rotacion-laboral-ibm-hr-jm
+## Captura del dashboard
+
+![Dashboard de rotación laboral](captura_dashboard.png)
