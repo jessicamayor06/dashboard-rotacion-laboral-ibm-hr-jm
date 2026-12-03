@@ -207,19 +207,19 @@ attrition_rate = (filtered_df["Attrition"].eq("Yes").mean() * 100)
 metric_col1, metric_col2, metric_col3, metric_col4 = st.columns(4)
 metric_col1.metric("Empleados en la selección", f"{record_count:,}".replace(",", "."))
 metric_col2.metric("Ingreso mensual promedio", format_number(mean_income))
-metric_col3.metric("Variación de ingresos", format_number(std_income))
+metric_col3.metric("Desviación estándar del ingreso", format_number(std_income), help="Mide cuánto se dispersan los ingresos respecto al promedio del grupo seleccionado.")
 metric_col4.metric("Abandono en la selección", f"{attrition_rate:.1f}%".replace(".", ","))
 
 with st.expander("Ver tabla de datos filtrada", expanded=True):
     visible_columns = [
-        "EmployeeNumber", "Age", "Department", "JobRole", "JobLevel",
+        "Age", "Department", "JobRole", "JobLevel",
         "Attrition", "MonthlyIncome", "TotalWorkingYears", "OverTime",
         "JobSatisfaction", "WorkLifeBalance",
     ]
     visible_columns = [column for column in visible_columns if column in filtered_df.columns]
     st.dataframe(
         filtered_df[visible_columns],
-        use_container_width=True,
+        width="stretch",
         hide_index=True,
     )
     st.caption(f"Se muestran {len(filtered_df):,} registros después de aplicar los filtros.".replace(",", "."))
@@ -237,18 +237,18 @@ chart_col1, chart_col2 = st.columns(2)
 with chart_col1:
     st.subheader("Permanencia y salida de empleados")
     fig = make_attrition_chart(filtered_df)
-    st.pyplot(fig, use_container_width=True)
+    st.pyplot(fig, width="stretch", alt="Gráfico de barras con el número de empleados que permanecen o abandonaron la empresa.")
     plt.close(fig)
 
 with chart_col2:
     st.subheader("Ingresos según permanencia")
     fig = make_income_boxplot(filtered_df)
-    st.pyplot(fig, use_container_width=True)
+    st.pyplot(fig, width="stretch", alt="Diagrama de caja que compara los ingresos mensuales de quienes permanecen y quienes abandonaron la empresa.")
     plt.close(fig)
 
 st.subheader("Experiencia laboral e ingreso mensual")
 fig = make_experience_scatter(filtered_df)
-st.pyplot(fig, use_container_width=True)
+st.pyplot(fig, width="stretch", alt="Diagrama de dispersión que relaciona los años de experiencia laboral con el ingreso mensual y distingue la condición de permanencia.")
 plt.close(fig)
 st.caption(
     "La relación observada describe un patrón en los datos; no demuestra que "
@@ -337,14 +337,15 @@ st.write(
 )
 
 st.subheader("Dos gráficos para acompañar los hallazgos")
+st.caption("Estas dos visualizaciones presentan el panorama general de los 1.470 registros originales y no cambian con los filtros del panel lateral.")
 narr_col1, narr_col2 = st.columns(2)
 with narr_col1:
     fig = make_attrition_chart(df)
-    st.pyplot(fig, use_container_width=True)
+    st.pyplot(fig, width="stretch", alt="Resumen general de empleados que permanecen o abandonaron la empresa, considerando los 1.470 registros.")
     plt.close(fig)
 with narr_col2:
     fig = make_experience_scatter(df)
-    st.pyplot(fig, use_container_width=True)
+    st.pyplot(fig, width="stretch", alt="Relación general entre años de experiencia laboral e ingreso mensual en el conjunto completo.")
     plt.close(fig)
 
 st.caption(
